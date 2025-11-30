@@ -1,6 +1,5 @@
-// src/pages/mentee/CourseDetailPage.jsx
 import React, { useState } from "react";
-import { NavLink, Link, useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 
 function AccordionSection({ title, children, defaultOpen = false }) {
   const [open, setOpen] = useState(defaultOpen);
@@ -24,65 +23,7 @@ export default function CourseDetailPage() {
 
   return (
     <div className="min-h-screen bg-white">
-      {/* TOP BAR */}
-      <header className="bg-[#0b6fe0] text-white shadow-md">
-        <div className="max-w-6xl mx-auto flex items-center justify-between px-6 py-3">
-          <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center border border-white/30">
-              <span className="text-xl">🎓</span>
-            </div>
-            <span className="font-semibold text-sm md:text-base">
-              Hệ thống quản lý học tập
-            </span>
-          </div>
-
-          <nav className="hidden md:flex items-center gap-6 text-sm">
-            <NavLink
-              to="/mentee"
-              className="hover:border-b hover:border-white/60"
-            >
-              Trang chủ
-            </NavLink>
-            <NavLink
-              to="/mentee/courses"
-              className={({ isActive }) =>
-                isActive
-                  ? "font-semibold border-b-2 border-white"
-                  : "hover:border-b hover:border-white/60"
-              }
-            >
-              Khóa học của tôi
-            </NavLink>
-            <NavLink
-              to="/mentee/register"
-              className="hover:border-b hover:border-white/60"
-            >
-              Đăng ký môn học
-            </NavLink>
-            <NavLink
-              to="/mentee/schedule"
-              className="hover:border-b hover:border-white/60"
-            >
-              Lịch học
-            </NavLink>
-          </nav>
-
-          <div className="flex items-center gap-3">
-            <button className="relative w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-lg">
-              🔔
-              <span className="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-red-500 text-[10px] flex items-center justify-center">
-                11
-              </span>
-            </button>
-            <div className="flex items-center gap-2 bg-white/10 px-3 py-1 rounded-full text-xs md:text-sm">
-              <span className="w-6 h-6 rounded-full bg-white/40 flex items-center justify-center text-[11px]">
-                U
-              </span>
-              <span>Username</span>
-            </div>
-          </div>
-        </div>
-      </header>
+      {/* Đã bỏ Navbar riêng, trang này sẽ nằm trong MainLayout chứa Navbar chung */}
 
       {/* CONTENT */}
       <main className="max-w-6xl mx-auto px-6 py-5">

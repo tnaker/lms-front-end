@@ -7,52 +7,52 @@ export default function Dashboard() {
   const stats = [
     {
       label: "Khóa học đã đăng ký",
-      value: 957,
+      value: 95,
       // Đổi sang màu nền nhẹ
       bg: "bg-[#e5f0f9]", 
       iconBg: PRIMARY_COLOR,
-      iconText: "KĐK", // Ký hiệu thay thế icon: Khóa Đã Đăng Ký
+      iconText: "ĐK", // Ký hiệu thay thế icon: Khóa Đã Đăng Ký
     },
     {
       label: "Khóa học đang học",
       value: 6,
       bg: "bg-[#e7f9e5]", 
       iconBg: PRIMARY_COLOR,
-      iconText: "KĐH", // Ký hiệu thay thế icon: Khóa Đang Học
+      iconText: "ĐH", // Ký hiệu thay thế icon: Khóa Đang Học
     },
     {
       label: "Khóa học đã hoàn thành",
-      value: 951,
+      value: 89,
       bg: "bg-[#f9e9e5]", 
       iconBg: PRIMARY_COLOR,
-      iconText: "KHT", // Ký hiệu thay thế icon: Khóa Hoàn Thành
+      iconText: "HT", // Ký hiệu thay thế icon: Khóa Hoàn Thành
     },
   ];
 
   const recentCourses = [
     {
-      title: "[Tên môn học]",
-      code: "[Mã môn]",
-      teacher: "[Tên giảng viên]",
-      term: "[Học kì]",
-      classCode: "[Mã lớp]",
-      img: "https://images.pexels.com/photos/4144099/pexels-photo-4144099.jpeg",
+      title: "Công Nghệ Phần Mềm",
+      code: "CO3001",
+      teacher: "Lê Đình Thuận",
+      term: "251",
+      classCode: "L01",
+      img: "/images/cnpm.png",
     },
     {
-      title: "[Tên môn học]",
-      code: "[Mã môn]",
-      teacher: "[Tên giảng viên]",
-      term: "[Học kì]",
-      classCode: "[Mã lớp]",
-      img: "https://images.pexels.com/photos/2280549/pexels-photo-2280549.jpeg",
+      title: "Lập Trình Nâng Cao",
+      code: "CO2039",
+      teacher: "Lê Đình Thuận",
+      term: "251",
+      classCode: "L02",
+      img: "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg",
     },
     {
-      title: "[Tên môn học]",
-      code: "[Mã môn]",
-      teacher: "[Tên giảng viên]",
-      term: "[Học kì]",
-      classCode: "[Mã lớp]",
-      img: "https://images.pexels.com/photos/256417/pexels-photo-256417.jpeg",
+      title: "Nhập Môn Điện Toán",
+      code: "CO1005",
+      teacher: "Vương Bá Thịnh",
+      term: "251",
+      classCode: "L03",
+      img: "/images/nmdt.png",
     },
   ];
 
